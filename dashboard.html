@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles/dashboard.css">
+    <script src="https://kit.fontawesome.com/21e95c29c4.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+
+    <div class="dashboard-container">
+      <!-- Sidebar Navigation -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <i class="fa-solid fa-table-columns"></i>
+          <a href="#" class="brand-link">My Dashboard</a>
+        </div>
+        <nav class="nav-links">
+          <ul>
+            <li>
+              <i class="fa-solid fa-house"></i>
+              <a href="#" class="active">Dashboard</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-user"></i>
+              <a href="#">My Profile</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-gear"></i>
+              <a href="#">My Preferences</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-sliders"></i>
+              <a href="#">Settings</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-right-from-bracket"></i>
+              <a href="#">Logout</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main -->
+      <div class="main-wrapper">
+        <div class="top-bar">
+          <a href="#">
+            <i class="fa-solid fa-user"></i>
+          </a>
+        </div>
+        <header class="dashboard-heading">
+          <div class="heading-text">
+            <h1>
+              Welcome to My Dashboard!
+            </h1>
+            <p>
+              Welcome to your personal dashboard! This is your central space to view and manage your personal information, preferences, and account details. Stay organized and keep track of your information in one convenient place.
+            </p>
+          </div>
+          <div class="heading-img">
+            <img src="assets/img/dashboard-icon.webp" alt="dashboard-img" width="300px">
+          </div>
+        </header>
+
+        <main class="main-container">
+          <!-- Dashboard Card Section -->
+          <section class="dashboard-cards">
+            <!-- Personal Information Card -->
+            <div class="card">
+              <i class="fa-solid fa-user-circle"></i>
+              <div class="card-content">
+                <h2>Personal Information</h2>
+                <p>View your details</p>
+              </div>
+              <a href="#" class="card-link">
+                <i class="fa-solid fa-arrow-alt-circle-right"></i>
+              </a>
+            </div>
+            <!-- My Preferences Card -->
+            <div class="card">
+              <i class="fa-solid fa-sliders"></i>
+              <div class="card-content">
+                <h2>My Preferences</h2>
+                <p>Manage your preferences</p>
+              </div>
+              <a href="#" class="card-link">
+                <i class="fa-solid fa-arrow-alt-circle-right"></i>
+              </a>
+            </div>
+            <!-- Account Information Card-->
+            <div class="card">
+              <i class="fa-solid fa-gear"></i>
+              <div class="card-content">
+                <h2>Account Information</h2>
+                <p>Update your account</p>
+              </div>
+              <a href="#" class="card-link">
+                <i class="fa-solid fa-arrow-alt-circle-right"></i>
+              </a>
+            </div>
+          </section>
+
+          <!-- Profile Overview -->
+          <section class="profile-overview">
+            <h2>Profile Overview</h2>
+
+            <div class="profile-info">
+              <p>
+                <strong>Full Name:</strong>
+                <span id="profile-name">John Rafael Ortega</span>
+              </p>
+              <p>
+                <strong>Age:</strong>
+                <span id="profile-age">21</span>
+              </p>
+              <p>
+                <strong>Student Status:</strong>
+                <span id="profile-status">Yes</span>
+              </p>
+            </div>
+          </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer-container">
+          <p>
+            &copy; 2026 My Personal Dashboard. All rights reserved
+          </p>
+        </footer>
+      </div>
+    </div>
+
+    <script src="scripts/dashboard.js"></script>
+  </body>
+</html>
